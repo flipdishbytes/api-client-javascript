@@ -172,8 +172,10 @@ Class | Method | HTTP request | Description
 *Flipdish.AppStoreEntitlementsApi* | [**getAppStoreAppEntitlements**](docs/AppStoreEntitlementsApi.md#getAppStoreAppEntitlements) | **GET** /api/v1.0/{appId}/appstore/apps/{appStoreAppId}/entitlements | 
 *Flipdish.AppsApi* | [**appsSetPropertyId**](docs/AppsApi.md#appsSetPropertyId) | **POST** /api/v1.0/apps/{appId}/orgId/{orgId} | 
 *Flipdish.AppsApi* | [**createApp**](docs/AppsApi.md#createApp) | **POST** /api/v1.0/apps | 
+*Flipdish.AppsApi* | [**deleteAppHomeScreenBackground**](docs/AppsApi.md#deleteAppHomeScreenBackground) | **DELETE** /api/v1.0/apps/{appId}/home-screen-background | 
 *Flipdish.AppsApi* | [**getApp**](docs/AppsApi.md#getApp) | **GET** /api/v1.0/apps/{appId} | 
 *Flipdish.AppsApi* | [**getAppHostnameStatus**](docs/AppsApi.md#getAppHostnameStatus) | **GET** /api/v1.0/apps/{appId}/hostnamestatus | 
+*Flipdish.AppsApi* | [**getAppMobileSettings**](docs/AppsApi.md#getAppMobileSettings) | **GET** /api/v1.0/apps/{appId}/mobile-app-settings | 
 *Flipdish.AppsApi* | [**getAppName**](docs/AppsApi.md#getAppName) | **GET** /api/v1.0/apps/{appId}/name | 
 *Flipdish.AppsApi* | [**getApps**](docs/AppsApi.md#getApps) | **GET** /api/v1.0/apps | 
 *Flipdish.AppsApi* | [**getCompliance**](docs/AppsApi.md#getCompliance) | **GET** /api/v1.0/apps/{appId}/compliance | 
@@ -185,11 +187,13 @@ Class | Method | HTTP request | Description
 *Flipdish.AppsApi* | [**setAppConfig**](docs/AppsApi.md#setAppConfig) | **POST** /api/v1.0/apps/{appId}/config | 
 *Flipdish.AppsApi* | [**setAppHostname**](docs/AppsApi.md#setAppHostname) | **POST** /api/v1.0/apps/{appId}/hostname | 
 *Flipdish.AppsApi* | [**setAppLanguages**](docs/AppsApi.md#setAppLanguages) | **POST** /api/v1.0/apps/{appId}/config/languages | 
+*Flipdish.AppsApi* | [**setAppMobileSettings**](docs/AppsApi.md#setAppMobileSettings) | **POST** /api/v1.0/apps/{appId}/mobile-app-settings | 
 *Flipdish.AppsApi* | [**setAppStoreName**](docs/AppsApi.md#setAppStoreName) | **POST** /api/v1.0/apps/{appId}/appstorename | 
 *Flipdish.AppsApi* | [**setCompliance**](docs/AppsApi.md#setCompliance) | **POST** /api/v1.0/apps/{appId}/compliance | 
 *Flipdish.AppsApi* | [**setPanaceaVanityUrl**](docs/AppsApi.md#setPanaceaVanityUrl) | **POST** /api/v1.0/apps/{appId}/panacea/url | 
 *Flipdish.AppsApi* | [**setThirdPartyIntegrations**](docs/AppsApi.md#setThirdPartyIntegrations) | **POST** /api/v1.0/apps/{appId}/third-party-integrations | 
 *Flipdish.AppsApi* | [**toggleNextGenWeb**](docs/AppsApi.md#toggleNextGenWeb) | **POST** /api/v1.0/apps/{appId}/nextgenweb | 
+*Flipdish.AppsApi* | [**uploadAppHomeScreenBackground**](docs/AppsApi.md#uploadAppHomeScreenBackground) | **POST** /api/v1.0/apps/{appId}/home-screen-background | 
 *Flipdish.AppsApi* | [**uploadAppLogo**](docs/AppsApi.md#uploadAppLogo) | **POST** /api/v1.0/apps/{appId}/logo | 
 *Flipdish.AuditLogsApi* | [**addOrderAuditLog**](docs/AuditLogsApi.md#addOrderAuditLog) | **POST** /api/v1.0/auditlogs/orders/{orderId} | 
 *Flipdish.AuditLogsApi* | [**addStoreAuditLogEvent**](docs/AuditLogsApi.md#addStoreAuditLogEvent) | **POST** /api/v1.0/auditlogs/stores/{storeId} | 
@@ -900,6 +904,7 @@ Class | Method | HTTP request | Description
  - [Flipdish.GroupedCoordinates](docs/GroupedCoordinates.md)
  - [Flipdish.HasPaymentMethodResponse](docs/HasPaymentMethodResponse.md)
  - [Flipdish.HomeAction](docs/HomeAction.md)
+ - [Flipdish.HomeScreenBackground](docs/HomeScreenBackground.md)
  - [Flipdish.HomeStatistics](docs/HomeStatistics.md)
  - [Flipdish.HttpPostedFileBase](docs/HttpPostedFileBase.md)
  - [Flipdish.HydraAssignedEvent](docs/HydraAssignedEvent.md)
@@ -1018,6 +1023,8 @@ Class | Method | HTTP request | Description
  - [Flipdish.Metafield](docs/Metafield.md)
  - [Flipdish.MetafieldDefinition](docs/MetafieldDefinition.md)
  - [Flipdish.MetafieldDefinitionRecommendation](docs/MetafieldDefinitionRecommendation.md)
+ - [Flipdish.MobileAppSettings](docs/MobileAppSettings.md)
+ - [Flipdish.MobileAppSettingsUpdateModel](docs/MobileAppSettingsUpdateModel.md)
  - [Flipdish.MobileAppsImage](docs/MobileAppsImage.md)
  - [Flipdish.MobileAppsStatistics](docs/MobileAppsStatistics.md)
  - [Flipdish.MobileAppsSubmission](docs/MobileAppsSubmission.md)
@@ -1319,6 +1326,7 @@ Class | Method | HTTP request | Description
  - [Flipdish.RestApiResultMenuZone](docs/RestApiResultMenuZone.md)
  - [Flipdish.RestApiResultMetadata](docs/RestApiResultMetadata.md)
  - [Flipdish.RestApiResultMetafieldDefinition](docs/RestApiResultMetafieldDefinition.md)
+ - [Flipdish.RestApiResultMobileAppSettings](docs/RestApiResultMobileAppSettings.md)
  - [Flipdish.RestApiResultMobileAppsImage](docs/RestApiResultMobileAppsImage.md)
  - [Flipdish.RestApiResultMobileAppsSubmission](docs/RestApiResultMobileAppsSubmission.md)
  - [Flipdish.RestApiResultMobileAppsSubmissionDetails](docs/RestApiResultMobileAppsSubmissionDetails.md)

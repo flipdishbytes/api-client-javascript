@@ -17,6 +17,7 @@ import AppConfigUpdateModel from '../model/AppConfigUpdateModel';
 import AppLookup from '../model/AppLookup';
 import CreateAppParameters from '../model/CreateAppParameters';
 import Language from '../model/Language';
+import MobileAppSettingsUpdateModel from '../model/MobileAppSettingsUpdateModel';
 import RestApiArrayResultSupportedCountry from '../model/RestApiArrayResultSupportedCountry';
 import RestApiErrorResult from '../model/RestApiErrorResult';
 import RestApiForbiddenResult from '../model/RestApiForbiddenResult';
@@ -24,6 +25,7 @@ import RestApiPaginationResultApp from '../model/RestApiPaginationResultApp';
 import RestApiResultApp from '../model/RestApiResultApp';
 import RestApiResultAppCompliance from '../model/RestApiResultAppCompliance';
 import RestApiResultDnsRecordInformation from '../model/RestApiResultDnsRecordInformation';
+import RestApiResultMobileAppSettings from '../model/RestApiResultMobileAppSettings';
 import RestApiStringResult from '../model/RestApiStringResult';
 import RestApiUnauthorizedResult from '../model/RestApiUnauthorizedResult';
 
@@ -134,6 +136,46 @@ export default class AppsApi {
     }
 
     /**
+     * Callback function to receive the result of the deleteAppHomeScreenBackground operation.
+     * @callback module:api/AppsApi~deleteAppHomeScreenBackgroundCallback
+     * @param {String} error Error message, if any.
+     * @param data This operation does not return a value.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * @param {String} appId 
+     * @param {module:api/AppsApi~deleteAppHomeScreenBackgroundCallback} callback The callback function, accepting three arguments: error, data, response
+     */
+    deleteAppHomeScreenBackground(appId, callback) {
+      let postBody = null;
+      // verify the required parameter 'appId' is set
+      if (appId === undefined || appId === null) {
+        throw new Error("Missing the required parameter 'appId' when calling deleteAppHomeScreenBackground");
+      }
+
+      let pathParams = {
+        'appId': appId
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['oauth2'];
+      let contentTypes = [];
+      let accepts = ['application/json', 'text/json', 'application/xml', 'text/xml'];
+      let returnType = null;
+      return this.apiClient.callApi(
+        '/api/v1.0/apps/{appId}/home-screen-background', 'DELETE',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
      * Callback function to receive the result of the getApp operation.
      * @callback module:api/AppsApi~getAppCallback
      * @param {String} error Error message, if any.
@@ -210,6 +252,47 @@ export default class AppsApi {
       let returnType = RestApiResultDnsRecordInformation;
       return this.apiClient.callApi(
         '/api/v1.0/apps/{appId}/hostnamestatus', 'GET',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
+     * Callback function to receive the result of the getAppMobileSettings operation.
+     * @callback module:api/AppsApi~getAppMobileSettingsCallback
+     * @param {String} error Error message, if any.
+     * @param {module:model/RestApiResultMobileAppSettings} data The data returned by the service call.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * @param {String} appId 
+     * @param {module:api/AppsApi~getAppMobileSettingsCallback} callback The callback function, accepting three arguments: error, data, response
+     * data is of type: {@link module:model/RestApiResultMobileAppSettings}
+     */
+    getAppMobileSettings(appId, callback) {
+      let postBody = null;
+      // verify the required parameter 'appId' is set
+      if (appId === undefined || appId === null) {
+        throw new Error("Missing the required parameter 'appId' when calling getAppMobileSettings");
+      }
+
+      let pathParams = {
+        'appId': appId
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['oauth2'];
+      let contentTypes = [];
+      let accepts = ['application/json', 'text/json', 'application/xml', 'text/xml'];
+      let returnType = RestApiResultMobileAppSettings;
+      return this.apiClient.callApi(
+        '/api/v1.0/apps/{appId}/mobile-app-settings', 'GET',
         pathParams, queryParams, headerParams, formParams, postBody,
         authNames, contentTypes, accepts, returnType, null, callback
       );
@@ -699,6 +782,51 @@ export default class AppsApi {
     }
 
     /**
+     * Callback function to receive the result of the setAppMobileSettings operation.
+     * @callback module:api/AppsApi~setAppMobileSettingsCallback
+     * @param {String} error Error message, if any.
+     * @param data This operation does not return a value.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * @param {String} appId 
+     * @param {module:model/MobileAppSettingsUpdateModel} update 
+     * @param {module:api/AppsApi~setAppMobileSettingsCallback} callback The callback function, accepting three arguments: error, data, response
+     */
+    setAppMobileSettings(appId, update, callback) {
+      let postBody = update;
+      // verify the required parameter 'appId' is set
+      if (appId === undefined || appId === null) {
+        throw new Error("Missing the required parameter 'appId' when calling setAppMobileSettings");
+      }
+      // verify the required parameter 'update' is set
+      if (update === undefined || update === null) {
+        throw new Error("Missing the required parameter 'update' when calling setAppMobileSettings");
+      }
+
+      let pathParams = {
+        'appId': appId
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['oauth2'];
+      let contentTypes = ['application/json', 'text/json', 'application/xml', 'text/xml', 'application/x-www-form-urlencoded'];
+      let accepts = ['application/json', 'text/json', 'application/xml', 'text/xml'];
+      let returnType = null;
+      return this.apiClient.callApi(
+        '/api/v1.0/apps/{appId}/mobile-app-settings', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
      * Callback function to receive the result of the setAppStoreName operation.
      * @callback module:api/AppsApi~setAppStoreNameCallback
      * @param {String} error Error message, if any.
@@ -937,6 +1065,52 @@ export default class AppsApi {
       let returnType = RestApiStringResult;
       return this.apiClient.callApi(
         '/api/v1.0/apps/{appId}/nextgenweb', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
+     * Callback function to receive the result of the uploadAppHomeScreenBackground operation.
+     * @callback module:api/AppsApi~uploadAppHomeScreenBackgroundCallback
+     * @param {String} error Error message, if any.
+     * @param data This operation does not return a value.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * @param {String} appId 
+     * @param {File} Image Home screen background
+     * @param {module:api/AppsApi~uploadAppHomeScreenBackgroundCallback} callback The callback function, accepting three arguments: error, data, response
+     */
+    uploadAppHomeScreenBackground(appId, Image, callback) {
+      let postBody = null;
+      // verify the required parameter 'appId' is set
+      if (appId === undefined || appId === null) {
+        throw new Error("Missing the required parameter 'appId' when calling uploadAppHomeScreenBackground");
+      }
+      // verify the required parameter 'Image' is set
+      if (Image === undefined || Image === null) {
+        throw new Error("Missing the required parameter 'Image' when calling uploadAppHomeScreenBackground");
+      }
+
+      let pathParams = {
+        'appId': appId
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+        'Image': Image
+      };
+
+      let authNames = ['oauth2'];
+      let contentTypes = ['multipart/form-data'];
+      let accepts = ['application/json', 'text/json', 'application/xml', 'text/xml'];
+      let returnType = null;
+      return this.apiClient.callApi(
+        '/api/v1.0/apps/{appId}/home-screen-background', 'POST',
         pathParams, queryParams, headerParams, formParams, postBody,
         authNames, contentTypes, accepts, returnType, null, callback
       );

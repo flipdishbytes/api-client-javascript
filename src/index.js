@@ -200,6 +200,7 @@ import GroupReference from './model/GroupReference';
 import GroupedCoordinates from './model/GroupedCoordinates';
 import HasPaymentMethodResponse from './model/HasPaymentMethodResponse';
 import HomeAction from './model/HomeAction';
+import HomeScreenBackground from './model/HomeScreenBackground';
 import HomeStatistics from './model/HomeStatistics';
 import HttpPostedFileBase from './model/HttpPostedFileBase';
 import HydraAssignedEvent from './model/HydraAssignedEvent';
@@ -318,6 +319,8 @@ import Metadata from './model/Metadata';
 import Metafield from './model/Metafield';
 import MetafieldDefinition from './model/MetafieldDefinition';
 import MetafieldDefinitionRecommendation from './model/MetafieldDefinitionRecommendation';
+import MobileAppSettings from './model/MobileAppSettings';
+import MobileAppSettingsUpdateModel from './model/MobileAppSettingsUpdateModel';
 import MobileAppsImage from './model/MobileAppsImage';
 import MobileAppsStatistics from './model/MobileAppsStatistics';
 import MobileAppsSubmission from './model/MobileAppsSubmission';
@@ -619,6 +622,7 @@ import RestApiResultMenuSectionItem from './model/RestApiResultMenuSectionItem';
 import RestApiResultMenuZone from './model/RestApiResultMenuZone';
 import RestApiResultMetadata from './model/RestApiResultMetadata';
 import RestApiResultMetafieldDefinition from './model/RestApiResultMetafieldDefinition';
+import RestApiResultMobileAppSettings from './model/RestApiResultMobileAppSettings';
 import RestApiResultMobileAppsImage from './model/RestApiResultMobileAppsImage';
 import RestApiResultMobileAppsSubmission from './model/RestApiResultMobileAppsSubmission';
 import RestApiResultMobileAppsSubmissionDetails from './model/RestApiResultMobileAppsSubmissionDetails';
@@ -2125,6 +2129,12 @@ export {
     HomeAction,
 
     /**
+     * The HomeScreenBackground model constructor.
+     * @property {module:model/HomeScreenBackground}
+     */
+    HomeScreenBackground,
+
+    /**
      * The HomeStatistics model constructor.
      * @property {module:model/HomeStatistics}
      */
@@ -2831,6 +2841,18 @@ export {
      * @property {module:model/MetafieldDefinitionRecommendation}
      */
     MetafieldDefinitionRecommendation,
+
+    /**
+     * The MobileAppSettings model constructor.
+     * @property {module:model/MobileAppSettings}
+     */
+    MobileAppSettings,
+
+    /**
+     * The MobileAppSettingsUpdateModel model constructor.
+     * @property {module:model/MobileAppSettingsUpdateModel}
+     */
+    MobileAppSettingsUpdateModel,
 
     /**
      * The MobileAppsImage model constructor.
@@ -4637,6 +4659,12 @@ export {
      * @property {module:model/RestApiResultMetafieldDefinition}
      */
     RestApiResultMetafieldDefinition,
+
+    /**
+     * The RestApiResultMobileAppSettings model constructor.
+     * @property {module:model/RestApiResultMobileAppSettings}
+     */
+    RestApiResultMobileAppSettings,
 
     /**
      * The RestApiResultMobileAppsImage model constructor.

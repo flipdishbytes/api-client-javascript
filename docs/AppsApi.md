@@ -6,8 +6,10 @@ Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**appsSetPropertyId**](AppsApi.md#appsSetPropertyId) | **POST** /api/v1.0/apps/{appId}/orgId/{orgId} | 
 [**createApp**](AppsApi.md#createApp) | **POST** /api/v1.0/apps | 
+[**deleteAppHomeScreenBackground**](AppsApi.md#deleteAppHomeScreenBackground) | **DELETE** /api/v1.0/apps/{appId}/home-screen-background | 
 [**getApp**](AppsApi.md#getApp) | **GET** /api/v1.0/apps/{appId} | 
 [**getAppHostnameStatus**](AppsApi.md#getAppHostnameStatus) | **GET** /api/v1.0/apps/{appId}/hostnamestatus | 
+[**getAppMobileSettings**](AppsApi.md#getAppMobileSettings) | **GET** /api/v1.0/apps/{appId}/mobile-app-settings | 
 [**getAppName**](AppsApi.md#getAppName) | **GET** /api/v1.0/apps/{appId}/name | 
 [**getApps**](AppsApi.md#getApps) | **GET** /api/v1.0/apps | 
 [**getCompliance**](AppsApi.md#getCompliance) | **GET** /api/v1.0/apps/{appId}/compliance | 
@@ -19,11 +21,13 @@ Method | HTTP request | Description
 [**setAppConfig**](AppsApi.md#setAppConfig) | **POST** /api/v1.0/apps/{appId}/config | 
 [**setAppHostname**](AppsApi.md#setAppHostname) | **POST** /api/v1.0/apps/{appId}/hostname | 
 [**setAppLanguages**](AppsApi.md#setAppLanguages) | **POST** /api/v1.0/apps/{appId}/config/languages | 
+[**setAppMobileSettings**](AppsApi.md#setAppMobileSettings) | **POST** /api/v1.0/apps/{appId}/mobile-app-settings | 
 [**setAppStoreName**](AppsApi.md#setAppStoreName) | **POST** /api/v1.0/apps/{appId}/appstorename | 
 [**setCompliance**](AppsApi.md#setCompliance) | **POST** /api/v1.0/apps/{appId}/compliance | 
 [**setPanaceaVanityUrl**](AppsApi.md#setPanaceaVanityUrl) | **POST** /api/v1.0/apps/{appId}/panacea/url | 
 [**setThirdPartyIntegrations**](AppsApi.md#setThirdPartyIntegrations) | **POST** /api/v1.0/apps/{appId}/third-party-integrations | 
 [**toggleNextGenWeb**](AppsApi.md#toggleNextGenWeb) | **POST** /api/v1.0/apps/{appId}/nextgenweb | 
+[**uploadAppHomeScreenBackground**](AppsApi.md#uploadAppHomeScreenBackground) | **POST** /api/v1.0/apps/{appId}/home-screen-background | 
 [**uploadAppLogo**](AppsApi.md#uploadAppLogo) | **POST** /api/v1.0/apps/{appId}/logo | 
 
 
@@ -124,6 +128,53 @@ Name | Type | Description  | Notes
 - **Accept**: application/json, text/json, application/xml, text/xml, Message, ErrorCode, StackTrace
 
 
+## deleteAppHomeScreenBackground
+
+> deleteAppHomeScreenBackground(appId)
+
+
+
+### Example
+
+```javascript
+import Flipdish from '@flipdish/api-client-javascript';
+let defaultClient = Flipdish.ApiClient.instance;
+// Configure OAuth2 access token for authorization: oauth2
+let oauth2 = defaultClient.authentications['oauth2'];
+oauth2.accessToken = 'YOUR ACCESS TOKEN';
+
+let apiInstance = new Flipdish.AppsApi();
+let appId = "appId_example"; // String | 
+apiInstance.deleteAppHomeScreenBackground(appId, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully.');
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **appId** | **String**|  | 
+
+### Return type
+
+null (empty response body)
+
+### Authorization
+
+[oauth2](../README.md#oauth2)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json, text/json, application/xml, text/xml
+
+
 ## getApp
 
 > RestApiResultApp getApp(appId)
@@ -216,6 +267,53 @@ Name | Type | Description  | Notes
 
 - **Content-Type**: Not defined
 - **Accept**: application/json, text/json, application/xml, text/xml, Data
+
+
+## getAppMobileSettings
+
+> RestApiResultMobileAppSettings getAppMobileSettings(appId)
+
+
+
+### Example
+
+```javascript
+import Flipdish from '@flipdish/api-client-javascript';
+let defaultClient = Flipdish.ApiClient.instance;
+// Configure OAuth2 access token for authorization: oauth2
+let oauth2 = defaultClient.authentications['oauth2'];
+oauth2.accessToken = 'YOUR ACCESS TOKEN';
+
+let apiInstance = new Flipdish.AppsApi();
+let appId = "appId_example"; // String | 
+apiInstance.getAppMobileSettings(appId, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully. Returned data: ' + data);
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **appId** | **String**|  | 
+
+### Return type
+
+[**RestApiResultMobileAppSettings**](RestApiResultMobileAppSettings.md)
+
+### Authorization
+
+[oauth2](../README.md#oauth2)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json, text/json, application/xml, text/xml
 
 
 ## getAppName
@@ -753,6 +851,55 @@ Name | Type | Description  | Notes
 - **Accept**: application/json, text/json, application/xml, text/xml, Data
 
 
+## setAppMobileSettings
+
+> setAppMobileSettings(appId, update)
+
+
+
+### Example
+
+```javascript
+import Flipdish from '@flipdish/api-client-javascript';
+let defaultClient = Flipdish.ApiClient.instance;
+// Configure OAuth2 access token for authorization: oauth2
+let oauth2 = defaultClient.authentications['oauth2'];
+oauth2.accessToken = 'YOUR ACCESS TOKEN';
+
+let apiInstance = new Flipdish.AppsApi();
+let appId = "appId_example"; // String | 
+let update = new Flipdish.MobileAppSettingsUpdateModel(); // MobileAppSettingsUpdateModel | 
+apiInstance.setAppMobileSettings(appId, update, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully.');
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **appId** | **String**|  | 
+ **update** | [**MobileAppSettingsUpdateModel**](MobileAppSettingsUpdateModel.md)|  | 
+
+### Return type
+
+null (empty response body)
+
+### Authorization
+
+[oauth2](../README.md#oauth2)
+
+### HTTP request headers
+
+- **Content-Type**: application/json, text/json, application/xml, text/xml, application/x-www-form-urlencoded
+- **Accept**: application/json, text/json, application/xml, text/xml
+
+
 ## setAppStoreName
 
 > setAppStoreName(appId, appStoreName)
@@ -1000,6 +1147,55 @@ Name | Type | Description  | Notes
 
 - **Content-Type**: Not defined
 - **Accept**: application/json, text/json, application/xml, text/xml, Data
+
+
+## uploadAppHomeScreenBackground
+
+> uploadAppHomeScreenBackground(appId, Image)
+
+
+
+### Example
+
+```javascript
+import Flipdish from '@flipdish/api-client-javascript';
+let defaultClient = Flipdish.ApiClient.instance;
+// Configure OAuth2 access token for authorization: oauth2
+let oauth2 = defaultClient.authentications['oauth2'];
+oauth2.accessToken = 'YOUR ACCESS TOKEN';
+
+let apiInstance = new Flipdish.AppsApi();
+let appId = "appId_example"; // String | 
+let Image = "/path/to/file"; // File | Home screen background
+apiInstance.uploadAppHomeScreenBackground(appId, Image, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully.');
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **appId** | **String**|  | 
+ **Image** | **File**| Home screen background | 
+
+### Return type
+
+null (empty response body)
+
+### Authorization
+
+[oauth2](../README.md#oauth2)
+
+### HTTP request headers
+
+- **Content-Type**: multipart/form-data
+- **Accept**: application/json, text/json, application/xml, text/xml
 
 
 ## uploadAppLogo

@@ -68,6 +68,16 @@
         done();
       });
     });
+    describe('deleteAppHomeScreenBackground', function() {
+      it('should call deleteAppHomeScreenBackground successfully', function(done) {
+        //uncomment below and update the code to test deleteAppHomeScreenBackground
+        //instance.deleteAppHomeScreenBackground(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
     describe('getApp', function() {
       it('should call getApp successfully', function(done) {
         //uncomment below and update the code to test getApp
@@ -82,6 +92,16 @@
       it('should call getAppHostnameStatus successfully', function(done) {
         //uncomment below and update the code to test getAppHostnameStatus
         //instance.getAppHostnameStatus(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
+    describe('getAppMobileSettings', function() {
+      it('should call getAppMobileSettings successfully', function(done) {
+        //uncomment below and update the code to test getAppMobileSettings
+        //instance.getAppMobileSettings(function(error) {
         //  if (error) throw error;
         //expect().to.be();
         //});
@@ -198,6 +218,16 @@
         done();
       });
     });
+    describe('setAppMobileSettings', function() {
+      it('should call setAppMobileSettings successfully', function(done) {
+        //uncomment below and update the code to test setAppMobileSettings
+        //instance.setAppMobileSettings(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
     describe('setAppStoreName', function() {
       it('should call setAppStoreName successfully', function(done) {
         //uncomment below and update the code to test setAppStoreName
@@ -242,6 +272,16 @@
       it('should call toggleNextGenWeb successfully', function(done) {
         //uncomment below and update the code to test toggleNextGenWeb
         //instance.toggleNextGenWeb(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
+    describe('uploadAppHomeScreenBackground', function() {
+      it('should call uploadAppHomeScreenBackground successfully', function(done) {
+        //uncomment below and update the code to test uploadAppHomeScreenBackground
+        //instance.uploadAppHomeScreenBackground(function(error) {
         //  if (error) throw error;
         //expect().to.be();
         //});
