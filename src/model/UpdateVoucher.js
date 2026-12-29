@@ -12,6 +12,7 @@
  */
 
 import ApiClient from '../ApiClient';
+import PromotionMenuItem from './PromotionMenuItem';
 import ValidityPeriod from './ValidityPeriod';
 
 /**
@@ -55,8 +56,8 @@ class UpdateVoucher {
             if (data.hasOwnProperty('PromotionName')) {
                 obj['PromotionName'] = ApiClient.convertToType(data['PromotionName'], 'String');
             }
-            if (data.hasOwnProperty('PromotionAwardMenuItemPublicIds')) {
-                obj['PromotionAwardMenuItemPublicIds'] = ApiClient.convertToType(data['PromotionAwardMenuItemPublicIds'], ['String']);
+            if (data.hasOwnProperty('PromotionAwardMenuItems')) {
+                obj['PromotionAwardMenuItems'] = ApiClient.convertToType(data['PromotionAwardMenuItems'], [PromotionMenuItem]);
             }
             if (data.hasOwnProperty('Code')) {
                 obj['Code'] = ApiClient.convertToType(data['Code'], 'String');
@@ -133,6 +134,12 @@ class UpdateVoucher {
             if (data.hasOwnProperty('MaxRedemptions')) {
                 obj['MaxRedemptions'] = ApiClient.convertToType(data['MaxRedemptions'], 'Number');
             }
+            if (data.hasOwnProperty('DiscountTags')) {
+                obj['DiscountTags'] = ApiClient.convertToType(data['DiscountTags'], ['String']);
+            }
+            if (data.hasOwnProperty('MaxDiscountedLines')) {
+                obj['MaxDiscountedLines'] = ApiClient.convertToType(data['MaxDiscountedLines'], 'Number');
+            }
         }
         return obj;
     }
@@ -154,9 +161,9 @@ UpdateVoucher.prototype['PromotionName'] = undefined;
 
 /**
  * The updated menu items that the promotion awards
- * @member {Array.<String>} PromotionAwardMenuItemPublicIds
+ * @member {Array.<module:model/PromotionMenuItem>} PromotionAwardMenuItems
  */
-UpdateVoucher.prototype['PromotionAwardMenuItemPublicIds'] = undefined;
+UpdateVoucher.prototype['PromotionAwardMenuItems'] = undefined;
 
 /**
  * Voucher Code
@@ -307,6 +314,18 @@ UpdateVoucher.prototype['CustomerId'] = undefined;
  * @member {Number} MaxRedemptions
  */
 UpdateVoucher.prototype['MaxRedemptions'] = undefined;
+
+/**
+ * RMS Discount tag codes that restrict the voucher. When set, the discount applies only to the order items and modifiers that carry at least one of these tags, and a lump discount amount is taken off each of them, for at most MaxDiscountedLines of them when that is set. Only for PercentageDiscount and LumpDiscount vouchers, and not together with IncludeDeliveryFee. On update: leave out (or send null) to keep the current tags, send an empty list to remove them, which also removes MaxDiscountedLines. Codes are matched ignoring case.
+ * @member {Array.<String>} DiscountTags
+ */
+UpdateVoucher.prototype['DiscountTags'] = undefined;
+
+/**
+ * The maximum number of items and modifiers the voucher discounts in one order. Only used when DiscountTags is set: on a voucher without tags it is ignored and not stored, and it is removed when the tags are removed. The cheapest matching ones are discounted first, and ones priced at zero are not counted. If not set then there is no limit. On update: leave out to keep the current value, send null to remove the limit.
+ * @member {Number} MaxDiscountedLines
+ */
+UpdateVoucher.prototype['MaxDiscountedLines'] = undefined;
 
 
 

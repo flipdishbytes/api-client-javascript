@@ -66,6 +66,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property RmsMenuId (base name: "RmsMenuId")', function() {
+      // uncomment below and update the code to test the property RmsMenuId
+      //var instance = new Flipdish.PromotionDetails();
+      //expect(instance).to.be();
+    });
+
     it('should have the property PromotionAwards (base name: "PromotionAwards")', function() {
       // uncomment below and update the code to test the property PromotionAwards
       //var instance = new Flipdish.PromotionDetails();

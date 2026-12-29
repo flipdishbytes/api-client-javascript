@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **PromotionId** | **Number** | Promotion ID to update | [optional] 
 **PromotionName** | **String** | The updated name of the promotion | [optional] 
-**PromotionAwardMenuItemPublicIds** | **[String]** | The updated menu items that the promotion awards | [optional] 
+**PromotionAwardMenuItems** | [**[PromotionMenuItem]**](PromotionMenuItem.md) | The updated menu items that the promotion awards | [optional] 
 **Code** | **String** | Voucher Code | [optional] 
 **Description** | **String** | Voucher Description (Visible on printout) | [optional] 
 **Stores** | **[Number]** | Stores that this voucher applies to | [optional] 
@@ -32,6 +32,8 @@ Name | Type | Description | Notes
 **VoucherSubType** | **String** | Voucher Subtype | [optional] 
 **CustomerId** | **Number** | Customer UserID | [optional] 
 **MaxRedemptions** | **Number** | Maximum number of times the voucher can be redeemed (used) | [optional] 
+**DiscountTags** | **[String]** | RMS Discount tag codes that restrict the voucher. When set, the discount applies only to the order items and modifiers that carry at least one of these tags, and a lump discount amount is taken off each of them, for at most MaxDiscountedLines of them when that is set. Only for PercentageDiscount and LumpDiscount vouchers, and not together with IncludeDeliveryFee. On update: leave out (or send null) to keep the current tags, send an empty list to remove them, which also removes MaxDiscountedLines. Codes are matched ignoring case. | [optional] 
+**MaxDiscountedLines** | **Number** | The maximum number of items and modifiers the voucher discounts in one order. Only used when DiscountTags is set: on a voucher without tags it is ignored and not stored, and it is removed when the tags are removed. The cheapest matching ones are discounted first, and ones priced at zero are not counted. If not set then there is no limit. On update: leave out to keep the current value, send null to remove the limit. | [optional] 
 
 
 

@@ -73,6 +73,58 @@ export default class StoresApi {
 
 
     /**
+     * Callback function to receive the result of the addSupportedSalesChannelType operation.
+     * @callback module:api/StoresApi~addSupportedSalesChannelTypeCallback
+     * @param {String} error Error message, if any.
+     * @param data This operation does not return a value.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * @param {String} propertyId 
+     * @param {Number} storeId 
+     * @param {module:model/String} salesChannelType 
+     * @param {module:api/StoresApi~addSupportedSalesChannelTypeCallback} callback The callback function, accepting three arguments: error, data, response
+     */
+    addSupportedSalesChannelType(propertyId, storeId, salesChannelType, callback) {
+      let postBody = null;
+      // verify the required parameter 'propertyId' is set
+      if (propertyId === undefined || propertyId === null) {
+        throw new Error("Missing the required parameter 'propertyId' when calling addSupportedSalesChannelType");
+      }
+      // verify the required parameter 'storeId' is set
+      if (storeId === undefined || storeId === null) {
+        throw new Error("Missing the required parameter 'storeId' when calling addSupportedSalesChannelType");
+      }
+      // verify the required parameter 'salesChannelType' is set
+      if (salesChannelType === undefined || salesChannelType === null) {
+        throw new Error("Missing the required parameter 'salesChannelType' when calling addSupportedSalesChannelType");
+      }
+
+      let pathParams = {
+        'propertyId': propertyId,
+        'storeId': storeId,
+        'salesChannelType': salesChannelType
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['oauth2'];
+      let contentTypes = [];
+      let accepts = ['application/json', 'text/json', 'application/xml', 'text/xml'];
+      let returnType = null;
+      return this.apiClient.callApi(
+        '/api/v1.0/properties/{propertyId}/stores/{storeId}/supportedSalesChannels/{salesChannelType}', 'POST',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
      * Callback function to receive the result of the archiveStore operation.
      * @callback module:api/StoresApi~archiveStoreCallback
      * @param {String} error Error message, if any.
@@ -1374,6 +1426,58 @@ export default class StoresApi {
       let returnType = null;
       return this.apiClient.callApi(
         '/api/v1.0/stores/{storeId}/feeConfig/deliveryZones', 'PUT',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null, callback
+      );
+    }
+
+    /**
+     * Callback function to receive the result of the removeSupportedSalesChannelType operation.
+     * @callback module:api/StoresApi~removeSupportedSalesChannelTypeCallback
+     * @param {String} error Error message, if any.
+     * @param data This operation does not return a value.
+     * @param {String} response The complete HTTP response.
+     */
+
+    /**
+     * @param {String} propertyId 
+     * @param {Number} storeId 
+     * @param {module:model/String} salesChannelType 
+     * @param {module:api/StoresApi~removeSupportedSalesChannelTypeCallback} callback The callback function, accepting three arguments: error, data, response
+     */
+    removeSupportedSalesChannelType(propertyId, storeId, salesChannelType, callback) {
+      let postBody = null;
+      // verify the required parameter 'propertyId' is set
+      if (propertyId === undefined || propertyId === null) {
+        throw new Error("Missing the required parameter 'propertyId' when calling removeSupportedSalesChannelType");
+      }
+      // verify the required parameter 'storeId' is set
+      if (storeId === undefined || storeId === null) {
+        throw new Error("Missing the required parameter 'storeId' when calling removeSupportedSalesChannelType");
+      }
+      // verify the required parameter 'salesChannelType' is set
+      if (salesChannelType === undefined || salesChannelType === null) {
+        throw new Error("Missing the required parameter 'salesChannelType' when calling removeSupportedSalesChannelType");
+      }
+
+      let pathParams = {
+        'propertyId': propertyId,
+        'storeId': storeId,
+        'salesChannelType': salesChannelType
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['oauth2'];
+      let contentTypes = [];
+      let accepts = ['application/json', 'text/json', 'application/xml', 'text/xml'];
+      let returnType = null;
+      return this.apiClient.callApi(
+        '/api/v1.0/properties/{propertyId}/stores/{storeId}/supportedSalesChannels/{salesChannelType}', 'DELETE',
         pathParams, queryParams, headerParams, formParams, postBody,
         authNames, contentTypes, accepts, returnType, null, callback
       );

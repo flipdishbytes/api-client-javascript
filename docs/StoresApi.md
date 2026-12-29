@@ -4,6 +4,7 @@ All URIs are relative to *https://api.flipdish.co*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
+[**addSupportedSalesChannelType**](StoresApi.md#addSupportedSalesChannelType) | **POST** /api/v1.0/properties/{propertyId}/stores/{storeId}/supportedSalesChannels/{salesChannelType} | 
 [**archiveStore**](StoresApi.md#archiveStore) | **POST** /api/v1.0/stores/{storeId}/archive | 
 [**assignMenu**](StoresApi.md#assignMenu) | **POST** /api/v1.0/stores/{storeId}/menu/{menuId} | 
 [**cloneStore**](StoresApi.md#cloneStore) | **POST** /api/v1.0/stores/{storeId}/clone | 
@@ -32,6 +33,7 @@ Method | HTTP request | Description
 [**getStoresByStoreIdWithValidations**](StoresApi.md#getStoresByStoreIdWithValidations) | **GET** /api/v1.0/{appId}/storevalidation/kiosk | 
 [**publishStore**](StoresApi.md#publishStore) | **POST** /api/v1.0/stores/{storeId}/publish | 
 [**putStoreDeliveryFeeConfig**](StoresApi.md#putStoreDeliveryFeeConfig) | **PUT** /api/v1.0/stores/{storeId}/feeConfig/deliveryZones | 
+[**removeSupportedSalesChannelType**](StoresApi.md#removeSupportedSalesChannelType) | **DELETE** /api/v1.0/properties/{propertyId}/stores/{storeId}/supportedSalesChannels/{salesChannelType} | 
 [**setBusinessHours**](StoresApi.md#setBusinessHours) | **POST** /api/v1.0/stores/{storeId}/availability/{deliveryType} | 
 [**setPreOrdeEnabled**](StoresApi.md#setPreOrdeEnabled) | **POST** /api/v1.0/stores/{storeId}/preorderconfig/{deliveryType}/enabled | 
 [**setStoreCollectionSettings**](StoresApi.md#setStoreCollectionSettings) | **POST** /api/v1.0/stores/{storeId}/collectionsettings | 
@@ -45,6 +47,57 @@ Method | HTTP request | Description
 [**updateStoreAddressCoordinates**](StoresApi.md#updateStoreAddressCoordinates) | **POST** /api/v1.0/stores/{storeId}/address/coordinates | 
 [**updateStoreAddressForm**](StoresApi.md#updateStoreAddressForm) | **POST** /api/v1.0/stores/{storeId}/addressform | 
 
+
+
+## addSupportedSalesChannelType
+
+> addSupportedSalesChannelType(propertyId, storeId, salesChannelType)
+
+
+
+### Example
+
+```javascript
+import Flipdish from '@flipdish/api-client-javascript';
+let defaultClient = Flipdish.ApiClient.instance;
+// Configure OAuth2 access token for authorization: oauth2
+let oauth2 = defaultClient.authentications['oauth2'];
+oauth2.accessToken = 'YOUR ACCESS TOKEN';
+
+let apiInstance = new Flipdish.StoresApi();
+let propertyId = "propertyId_example"; // String | 
+let storeId = 56; // Number | 
+let salesChannelType = "salesChannelType_example"; // String | 
+apiInstance.addSupportedSalesChannelType(propertyId, storeId, salesChannelType, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully.');
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **propertyId** | **String**|  | 
+ **storeId** | **Number**|  | 
+ **salesChannelType** | **String**|  | 
+
+### Return type
+
+null (empty response body)
+
+### Authorization
+
+[oauth2](../README.md#oauth2)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json, text/json, application/xml, text/xml
 
 
 ## archiveStore
@@ -1473,6 +1526,57 @@ null (empty response body)
 
 - **Content-Type**: application/json, text/json, application/xml, text/xml, application/x-www-form-urlencoded
 - **Accept**: Message, ErrorCode, StackTrace, application/json, text/json, application/xml, text/xml
+
+
+## removeSupportedSalesChannelType
+
+> removeSupportedSalesChannelType(propertyId, storeId, salesChannelType)
+
+
+
+### Example
+
+```javascript
+import Flipdish from '@flipdish/api-client-javascript';
+let defaultClient = Flipdish.ApiClient.instance;
+// Configure OAuth2 access token for authorization: oauth2
+let oauth2 = defaultClient.authentications['oauth2'];
+oauth2.accessToken = 'YOUR ACCESS TOKEN';
+
+let apiInstance = new Flipdish.StoresApi();
+let propertyId = "propertyId_example"; // String | 
+let storeId = 56; // Number | 
+let salesChannelType = "salesChannelType_example"; // String | 
+apiInstance.removeSupportedSalesChannelType(propertyId, storeId, salesChannelType, (error, data, response) => {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully.');
+  }
+});
+```
+
+### Parameters
+
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **propertyId** | **String**|  | 
+ **storeId** | **Number**|  | 
+ **salesChannelType** | **String**|  | 
+
+### Return type
+
+null (empty response body)
+
+### Authorization
+
+[oauth2](../README.md#oauth2)
+
+### HTTP request headers
+
+- **Content-Type**: Not defined
+- **Accept**: application/json, text/json, application/xml, text/xml
 
 
 ## setBusinessHours

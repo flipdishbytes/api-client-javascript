@@ -95,7 +95,7 @@ StoreCreateBase.prototype['StaffLanguage'] = undefined;
 StoreCreateBase.prototype['SalesChannelType'] = undefined;
 
 /**
- * Phone Number
+ * Read-only. The store's phone number is managed on its property; a value sent here is ignored.
  * @member {String} PhoneNumber
  */
 StoreCreateBase.prototype['PhoneNumber'] = undefined;

@@ -5,6 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Name** | **String** | Promotion Name | [optional] 
-**MenuItemPublicIds** | **[String]** | Promotion Menu Item Awards | [optional] 
+**MenuItems** | [**[PromotionMenuItem]**](PromotionMenuItem.md) | Promotion Menu Item Awards | [optional] 
+**RmsMenuId** | **String** | RMS menu the award items were picked from (display only) | [optional] 
 
 

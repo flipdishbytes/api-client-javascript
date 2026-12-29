@@ -871,7 +871,13 @@ PayoutOtherCharge['ChargeTypeEnum'] = {
      * value: "Tips"
      * @const
      */
-    "Tips": "Tips"
+    "Tips": "Tips",
+
+    /**
+     * value: "Delivery"
+     * @const
+     */
+    "Delivery": "Delivery"
 };
 
 

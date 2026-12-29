@@ -341,7 +341,7 @@ Store.prototype['AppIds'] = undefined;
 Store.prototype['PropertyId'] = undefined;
 
 /**
- * Phone number
+ * Read-only. The store's phone number is managed on its property; a value sent on update is ignored.
  * @member {String} PhoneNumber
  */
 Store.prototype['PhoneNumber'] = undefined;

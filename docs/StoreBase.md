@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**PhoneNumber** | **String** | Phone number | [optional] 
+**PhoneNumber** | **String** | Read-only. The store&#39;s phone number is managed on its property; a value sent on update is ignored. | [optional] 
 **AlwaysAppearOpen** | **Boolean** | True if the store always appears open | [optional] 
 **PreOrderEnabled** | **Boolean** | True if the store accepts pre-orders | [optional] 
 **TakeOutEnabled** | **Boolean** | True if the store accepts take-out orders | [optional] 

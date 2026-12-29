@@ -55,6 +55,9 @@ class PromotionDetails {
             if (data.hasOwnProperty('Name')) {
                 obj['Name'] = ApiClient.convertToType(data['Name'], 'String');
             }
+            if (data.hasOwnProperty('RmsMenuId')) {
+                obj['RmsMenuId'] = ApiClient.convertToType(data['RmsMenuId'], 'String');
+            }
             if (data.hasOwnProperty('PromotionAwards')) {
                 obj['PromotionAwards'] = ApiClient.convertToType(data['PromotionAwards'], [PromotionAward]);
             }
@@ -76,6 +79,12 @@ PromotionDetails.prototype['PromotionId'] = undefined;
  * @member {String} Name
  */
 PromotionDetails.prototype['Name'] = undefined;
+
+/**
+ * RMS menu the award items were picked from (display only)
+ * @member {String} RmsMenuId
+ */
+PromotionDetails.prototype['RmsMenuId'] = undefined;
 
 /**
  * The items that this promotion will award

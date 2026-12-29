@@ -149,7 +149,7 @@ class StoreBase {
 }
 
 /**
- * Phone number
+ * Read-only. The store's phone number is managed on its property; a value sent on update is ignored.
  * @member {String} PhoneNumber
  */
 StoreBase.prototype['PhoneNumber'] = undefined;

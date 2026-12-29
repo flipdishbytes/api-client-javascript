@@ -565,6 +565,7 @@ Class | Method | HTTP request | Description
 *Flipdish.StoreGroupsApi* | [**updateStoreGroup**](docs/StoreGroupsApi.md#updateStoreGroup) | **POST** /api/v1.0/storegroups/{storeGroupId} | 
 *Flipdish.StoreOrderCapacityApi* | [**getStoreOrderCapacity**](docs/StoreOrderCapacityApi.md#getStoreOrderCapacity) | **GET** /api/v1.0/{appId}/storeordercapacity/{storeId}/{deliveryType} | 
 *Flipdish.StoreOrderCapacityApi* | [**updateStoreOrderCapacityConfig**](docs/StoreOrderCapacityApi.md#updateStoreOrderCapacityConfig) | **POST** /api/v1.0/{appId}/storeordercapacity/{storeId} | 
+*Flipdish.StoresApi* | [**addSupportedSalesChannelType**](docs/StoresApi.md#addSupportedSalesChannelType) | **POST** /api/v1.0/properties/{propertyId}/stores/{storeId}/supportedSalesChannels/{salesChannelType} | 
 *Flipdish.StoresApi* | [**archiveStore**](docs/StoresApi.md#archiveStore) | **POST** /api/v1.0/stores/{storeId}/archive | 
 *Flipdish.StoresApi* | [**assignMenu**](docs/StoresApi.md#assignMenu) | **POST** /api/v1.0/stores/{storeId}/menu/{menuId} | 
 *Flipdish.StoresApi* | [**cloneStore**](docs/StoresApi.md#cloneStore) | **POST** /api/v1.0/stores/{storeId}/clone | 
@@ -593,6 +594,7 @@ Class | Method | HTTP request | Description
 *Flipdish.StoresApi* | [**getStoresByStoreIdWithValidations**](docs/StoresApi.md#getStoresByStoreIdWithValidations) | **GET** /api/v1.0/{appId}/storevalidation/kiosk | 
 *Flipdish.StoresApi* | [**publishStore**](docs/StoresApi.md#publishStore) | **POST** /api/v1.0/stores/{storeId}/publish | 
 *Flipdish.StoresApi* | [**putStoreDeliveryFeeConfig**](docs/StoresApi.md#putStoreDeliveryFeeConfig) | **PUT** /api/v1.0/stores/{storeId}/feeConfig/deliveryZones | 
+*Flipdish.StoresApi* | [**removeSupportedSalesChannelType**](docs/StoresApi.md#removeSupportedSalesChannelType) | **DELETE** /api/v1.0/properties/{propertyId}/stores/{storeId}/supportedSalesChannels/{salesChannelType} | 
 *Flipdish.StoresApi* | [**setBusinessHours**](docs/StoresApi.md#setBusinessHours) | **POST** /api/v1.0/stores/{storeId}/availability/{deliveryType} | 
 *Flipdish.StoresApi* | [**setPreOrdeEnabled**](docs/StoresApi.md#setPreOrdeEnabled) | **POST** /api/v1.0/stores/{storeId}/preorderconfig/{deliveryType}/enabled | 
 *Flipdish.StoresApi* | [**setStoreCollectionSettings**](docs/StoresApi.md#setStoreCollectionSettings) | **POST** /api/v1.0/stores/{storeId}/collectionsettings | 
@@ -1137,6 +1139,7 @@ Class | Method | HTTP request | Description
  - [Flipdish.ProductReference](docs/ProductReference.md)
  - [Flipdish.PromotionAward](docs/PromotionAward.md)
  - [Flipdish.PromotionDetails](docs/PromotionDetails.md)
+ - [Flipdish.PromotionMenuItem](docs/PromotionMenuItem.md)
  - [Flipdish.PublishMenuChanges](docs/PublishMenuChanges.md)
  - [Flipdish.PushNotificationDeletedEvent](docs/PushNotificationDeletedEvent.md)
  - [Flipdish.PushNotificationRequest](docs/PushNotificationRequest.md)

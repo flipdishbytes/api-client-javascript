@@ -267,6 +267,8 @@ Name | Type | Description | Notes
 
 * `Tips` (value: `"Tips"`)
 
+* `Delivery` (value: `"Delivery"`)
+
 
 
 

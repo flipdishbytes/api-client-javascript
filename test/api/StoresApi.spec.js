@@ -48,6 +48,16 @@
   }
 
   describe('StoresApi', function() {
+    describe('addSupportedSalesChannelType', function() {
+      it('should call addSupportedSalesChannelType successfully', function(done) {
+        //uncomment below and update the code to test addSupportedSalesChannelType
+        //instance.addSupportedSalesChannelType(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
     describe('archiveStore', function() {
       it('should call archiveStore successfully', function(done) {
         //uncomment below and update the code to test archiveStore
@@ -322,6 +332,16 @@
       it('should call putStoreDeliveryFeeConfig successfully', function(done) {
         //uncomment below and update the code to test putStoreDeliveryFeeConfig
         //instance.putStoreDeliveryFeeConfig(function(error) {
+        //  if (error) throw error;
+        //expect().to.be();
+        //});
+        done();
+      });
+    });
+    describe('removeSupportedSalesChannelType', function() {
+      it('should call removeSupportedSalesChannelType successfully', function(done) {
+        //uncomment below and update the code to test removeSupportedSalesChannelType
+        //instance.removeSupportedSalesChannelType(function(error) {
         //  if (error) throw error;
         //expect().to.be();
         //});

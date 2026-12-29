@@ -66,8 +66,8 @@
       //expect(instance).to.be();
     });
 
-    it('should have the property PromotionAwardMenuItemPublicIds (base name: "PromotionAwardMenuItemPublicIds")', function() {
-      // uncomment below and update the code to test the property PromotionAwardMenuItemPublicIds
+    it('should have the property PromotionAwardMenuItems (base name: "PromotionAwardMenuItems")', function() {
+      // uncomment below and update the code to test the property PromotionAwardMenuItems
       //var instance = new Flipdish.UpdateVoucher();
       //expect(instance).to.be();
     });
@@ -218,6 +218,18 @@
 
     it('should have the property MaxRedemptions (base name: "MaxRedemptions")', function() {
       // uncomment below and update the code to test the property MaxRedemptions
+      //var instance = new Flipdish.UpdateVoucher();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property DiscountTags (base name: "DiscountTags")', function() {
+      // uncomment below and update the code to test the property DiscountTags
+      //var instance = new Flipdish.UpdateVoucher();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property MaxDiscountedLines (base name: "MaxDiscountedLines")', function() {
+      // uncomment below and update the code to test the property MaxDiscountedLines
       //var instance = new Flipdish.UpdateVoucher();
       //expect(instance).to.be();
     });

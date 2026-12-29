@@ -60,8 +60,14 @@
       //expect(instance).to.be();
     });
 
-    it('should have the property MenuItemPublicIds (base name: "MenuItemPublicIds")', function() {
-      // uncomment below and update the code to test the property MenuItemPublicIds
+    it('should have the property MenuItems (base name: "MenuItems")', function() {
+      // uncomment below and update the code to test the property MenuItems
+      //var instance = new Flipdish.CreatePromotion();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property RmsMenuId (base name: "RmsMenuId")', function() {
+      // uncomment below and update the code to test the property RmsMenuId
       //var instance = new Flipdish.CreatePromotion();
       //expect(instance).to.be();
     });

@@ -25,7 +25,7 @@ Name | Type | Description | Notes
 **FraudPreventionStrategy** | **String** | Fraud Prevention Strategy | [optional] 
 **AppIds** | **[String]** | Store&#39;s app ids | [optional] 
 **PropertyId** | **String** | Property Id | [optional] 
-**PhoneNumber** | **String** | Phone number | [optional] 
+**PhoneNumber** | **String** | Read-only. The store&#39;s phone number is managed on its property; a value sent on update is ignored. | [optional] 
 **AlwaysAppearOpen** | **Boolean** | True if the store always appears open | [optional] 
 **PreOrderEnabled** | **Boolean** | True if the store accepts pre-orders | [optional] 
 **TakeOutEnabled** | **Boolean** | True if the store accepts take-out orders | [optional] 

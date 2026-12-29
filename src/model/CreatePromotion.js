@@ -12,6 +12,7 @@
  */
 
 import ApiClient from '../ApiClient';
+import PromotionMenuItem from './PromotionMenuItem';
 
 /**
  * The CreatePromotion model module.
@@ -51,8 +52,11 @@ class CreatePromotion {
             if (data.hasOwnProperty('Name')) {
                 obj['Name'] = ApiClient.convertToType(data['Name'], 'String');
             }
-            if (data.hasOwnProperty('MenuItemPublicIds')) {
-                obj['MenuItemPublicIds'] = ApiClient.convertToType(data['MenuItemPublicIds'], ['String']);
+            if (data.hasOwnProperty('MenuItems')) {
+                obj['MenuItems'] = ApiClient.convertToType(data['MenuItems'], [PromotionMenuItem]);
+            }
+            if (data.hasOwnProperty('RmsMenuId')) {
+                obj['RmsMenuId'] = ApiClient.convertToType(data['RmsMenuId'], 'String');
             }
         }
         return obj;
@@ -69,9 +73,15 @@ CreatePromotion.prototype['Name'] = undefined;
 
 /**
  * Promotion Menu Item Awards
- * @member {Array.<String>} MenuItemPublicIds
+ * @member {Array.<module:model/PromotionMenuItem>} MenuItems
  */
-CreatePromotion.prototype['MenuItemPublicIds'] = undefined;
+CreatePromotion.prototype['MenuItems'] = undefined;
+
+/**
+ * RMS menu the award items were picked from (display only)
+ * @member {String} RmsMenuId
+ */
+CreatePromotion.prototype['RmsMenuId'] = undefined;
 
 
 

@@ -433,6 +433,7 @@ import Product from './model/Product';
 import ProductReference from './model/ProductReference';
 import PromotionAward from './model/PromotionAward';
 import PromotionDetails from './model/PromotionDetails';
+import PromotionMenuItem from './model/PromotionMenuItem';
 import PublishMenuChanges from './model/PublishMenuChanges';
 import PushNotificationDeletedEvent from './model/PushNotificationDeletedEvent';
 import PushNotificationRequest from './model/PushNotificationRequest';
@@ -3525,6 +3526,12 @@ export {
      * @property {module:model/PromotionDetails}
      */
     PromotionDetails,
+
+    /**
+     * The PromotionMenuItem model constructor.
+     * @property {module:model/PromotionMenuItem}
+     */
+    PromotionMenuItem,
 
     /**
      * The PublishMenuChanges model constructor.

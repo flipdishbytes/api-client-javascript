@@ -288,6 +288,18 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property DiscountTags (base name: "DiscountTags")', function() {
+      // uncomment below and update the code to test the property DiscountTags
+      //var instance = new Flipdish.VoucherWithStats();
+      //expect(instance).to.be();
+    });
+
+    it('should have the property MaxDiscountedLines (base name: "MaxDiscountedLines")', function() {
+      // uncomment below and update the code to test the property MaxDiscountedLines
+      //var instance = new Flipdish.VoucherWithStats();
+      //expect(instance).to.be();
+    });
+
   });
 
 }));

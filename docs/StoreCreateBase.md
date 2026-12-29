@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **EmailAddress** | **String** | Email address (visible to customers) | [optional] 
 **StaffLanguage** | **String** | Staff Language (used for communication with the staff)  Emails, Printouts etc | [optional] 
 **SalesChannelType** | **String** | Sales Channel Type | [optional] 
-**PhoneNumber** | **String** | Phone Number | [optional] 
+**PhoneNumber** | **String** | Read-only. The store&#39;s phone number is managed on its property; a value sent here is ignored. | [optional] 
 
 
 
